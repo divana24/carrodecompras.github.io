@@ -1,0 +1,92 @@
+[
+  {
+    "precio": 500000,
+    "id": 1,
+    "title": "Computador",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=600&h=600"
+  },
+  {
+    "precio": 30000,
+    "id": 2,
+    "title": "Pizza",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&h=600"
+  },
+  {
+    "precio": 30000000,
+    "id": 3,
+    "title": "Televisor",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=600&h=600"
+  },
+  {
+    "precio": 15000000,
+    "id": 4,
+    "title": "iphone 14",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1663499482523-1c0c1bae4ce1?auto=format&fit=crop&w=600&h=600"
+  },
+  {
+    "precio": 800000,
+    "id": 5,
+    "title": "Zapatos",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&h=600"
+  },
+  {
+    "precio": 100000,
+    "id": 6,
+    "title": "Camisa nike",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&h=600"
+  },
+  {
+    "precio": 100000,
+    "id": 7,
+    "title": "Microondas",
+    "thumbnailUrl": "micro.png"
+  },
+  {
+    "precio": 60000,
+    "id": 8,
+    "title": "Audifonos",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&h=600"
+  },
+  {
+    "precio": 100000,
+    "id": 9,
+    "title": "Bolso",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=600&h=600"
+  },
+  {
+    "precio": 90000,
+    "id": 10,
+    "title": "Pantalon",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=600&h=600"
+  },
+  {
+    "precio": 60000,
+    "id": 11,
+    "title": "Sudadera",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&h=600"
+  },
+  {
+    "precio": 100000,
+    "id": 12,
+    "title": "Reloj",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&h=600"
+  },
+  {
+    "precio": 90000,
+    "id": 13,
+    "title": "Horno Electrico",
+    "thumbnailUrl": "horno.png"
+  },
+  {
+    "precio": 200000,
+    "id": 14,
+    "title": "Lavadora",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1626806819282-2c1dc01a5e0c?auto=format&fit=crop&w=600&h=600"
+  },
+  {
+    "precio": 1000000,
+    "id": 15,
+    "title": "Tablet",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=600&h=600"
+  }
+]
